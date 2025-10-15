@@ -1,0 +1,18 @@
+<idea-plugin>
+    <id>com.kishan.getxgenerator</id>
+    <name>GetX Structure Generator</name>
+    <vendor email="you@example.com">Kishan</vendor>
+    <description>Generate feature folder with binding, controllers and screens for GetX.</description>
+    <idea-version since-build="241" until-build="242.*"/>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <actions>
+        <action id="GenerateGetXStructure"
+                class="com.kishan.getxstructureganarator.GenerateGetXAction"
+                text="Generate GetX Structure"
+                description="Creates binding, controller, screen folders and files">
+            <add-to-group group-id="ProjectViewPopupMenu" anchor="last"/>
+        </action>
+    </actions>
+</idea-plugin>
